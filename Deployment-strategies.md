@@ -9,6 +9,7 @@
 
 ## Reference websites
 * https://spacelift.io/blog/kubernetes-deployment-strategies
+* https://kodekloud.com/blog/kubernetes-services/
 * https://www.plural.sh/blog/kubernetes-deployments-guide/
 * https://2cloud.io/blog/kubernetes-deployment-strategies
 * https://spot.io/resources/kubernetes-autoscaling/8-kubernetes-deployment-strategies/
