@@ -11,12 +11,13 @@ $sudo apt install docker.io -y
 $sudo systemctl start docker
 $sudo systemctl enable docker
 $sudo apt install -y apt-transport-https ca-certificates curl
+$sudo apt-get install docker-compose-plugin
 ```
 
 Check docker
 ```
 $docker version
-docker ps
+$docker compose version
 ```
 
 ## 2. Install kubectl
