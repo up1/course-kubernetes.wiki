@@ -1,5 +1,5 @@
-# Install kubernetes clsuter with minikube
-* Ubuntu OS
+# Install kubernetes cluster with minikube
+* Ubuntu
 * minikube
 * kubectl
 * docker
