@@ -6,37 +6,37 @@
 
 ## 1. Install Docker
 ```
-sudo apt update -y
-sudo apt install docker.io -y
-sudo systemctl start docker
-sudo systemctl enable docker
-sudo apt install -y apt-transport-https ca-certificates curl
+$sudo apt update -y
+$sudo apt install docker.io -y
+$sudo systemctl start docker
+$sudo systemctl enable docker
+$sudo apt install -y apt-transport-https ca-certificates curl
 ```
 
 Check docker
 ```
-docker version
+$docker version
 docker ps
 ```
 
 ## 2. Install kubectl
 ```
-sudo snap install kubectl --classic
+$sudo snap install kubectl --classic
 
-kubectl version --client
+$kubectl version --client
 ```
 
 ## 3. Install minikube
 ```
-curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
-sudo install minikube-linux-amd64 /usr/local/bin/minikube
+$curl -LO https://storage.googleapis.com/minikube/releases/latest/minikube-linux-amd64
+$sudo install minikube-linux-amd64 /usr/local/bin/minikube
 
-minikube version
+$minikube version
 ```
 
 Start minikube with docker driver
 ```
-minikube start --driver=docker --force
+$minikube start --driver=docker --force
 ```
 
 Check status of minikube
