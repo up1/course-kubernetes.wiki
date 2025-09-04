@@ -1,4 +1,8 @@
-
+# Install kubernetes clsuter with minikube
+* Ubuntu OS
+* minikube
+* kubectl
+* docker
 
 ## 1. Install Docker
 ```
