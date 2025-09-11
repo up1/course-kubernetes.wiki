@@ -76,3 +76,27 @@ $kubectl get node
 NAME       STATUS   ROLES           AGE   VERSION
 minikube   Ready    control-plane   34s   v1.33.1
 ```
+
+## Remove all
+```
+1. remove docker 
+
+sudo systemctl stop docker
+sudo apt-get purge docker.io
+sudo apt-get purge docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+
+sudo rm -rf /var/lib/docker
+sudo rm -rf /var/lib/containerd
+
+sudo apt-get autoremove -y
+sudo apt-get autoclean
+
+2. remove kubectl
+
+sudo snap remove kubectl
+
+3. remove minikube
+
+minikube delete
+sudo rm /usr/local/bin/minikube
+```
