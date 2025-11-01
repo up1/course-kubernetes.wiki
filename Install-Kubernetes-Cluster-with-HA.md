@@ -32,3 +32,41 @@ $kubelet --version
 $kubectl version --client
 ```
 
+## 2. Setup Load balance with HAProxy
+
+```
+$sudo apt update
+$sudo apt install haproxy -y
+```
+
+Configure HAProxy
+```
+$sudo vi /etc/haproxy/haproxy.cfg
+```
+
+```
+frontend k8s-api
+    bind *:6443
+    mode tcp
+    option tcplog
+    default_backend k8s-masters
+
+backend k8s-masters
+    mode tcp
+    balance roundrobin
+    server master1 <control-plane-1-IP>:6443 check
+    server master2 <control-plane-2-IP>:6443 check
+    server master3 <control-plane-3-IP>:6443 check
+```
+
+Restart and check status
+```
+$sudo systemctl restart haproxy
+$sudo systemctl status haproxy
+```
+
+Check connection to LB
+```
+$telnet lb-ip 6443
+```
+
