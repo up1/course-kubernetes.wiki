@@ -120,4 +120,11 @@ To start using your cluster, you need to run the following as a regular user:
   sudo chown $(id -u):$(id -g) $HOME/.kube/config
 ```
 
+And join command from other control plane
+```
+$sudo kubeadm join <haproxy_ip>:6443 --token <your_token> \
+    --discovery-token-ca-cert-hash sha256:<hash> \
+    --control-plane --certificate-key <certificate_key>
+```
+
 
