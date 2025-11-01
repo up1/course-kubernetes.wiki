@@ -97,7 +97,7 @@ $telnet lb-ip 6443
 
 ## 4. Initialize the First Control Plane Node
 
-Intial cluster
+Initial cluster
 ```
 $sudo kubeadm init --control-plane-endpoint "<haproxy_ip>:6443" --upload-certs
 ```
@@ -112,4 +112,12 @@ and restart containerd
 ```
 $sudo systemctl status containerd
 ```
+
+To start using your cluster, you need to run the following as a regular user:
+```
+  mkdir -p $HOME/.kube
+  sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+  sudo chown $(id -u):$(id -g) $HOME/.kube/config
+```
+
 
