@@ -127,4 +127,18 @@ $sudo kubeadm join <haproxy_ip>:6443 --token <your_token> \
     --control-plane --certificate-key <certificate_key>
 ```
 
+## 5. Install the Network Plugin (CNI)
+* To enable communication between nodes, install a [network plugin](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)
+
+
+Got error !!
+```
+$kubectl get node
+```
+
+Install on first control plane node
+```
+$kubectl apply -f https://docs.projectcalico.org/manifests/calico.yaml
+```
+
 
