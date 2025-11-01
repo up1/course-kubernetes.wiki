@@ -95,3 +95,21 @@ Check connection to LB
 $telnet lb-ip 6443
 ```
 
+## 4. Initialize the First Control Plane Node
+
+Intial cluster
+```
+$sudo kubeadm init --control-plane-endpoint "<haproxy_ip>:6443" --upload-certs
+```
+
+Config containerd
+* Remove disabled_plugins = ["cri"] 
+```
+$vi /etc/containerd/config.toml
+```
+and restart containerd
+
+```
+$sudo systemctl status containerd
+```
+
