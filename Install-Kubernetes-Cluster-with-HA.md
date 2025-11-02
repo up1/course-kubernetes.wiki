@@ -134,6 +134,12 @@ NAME       STATUS   ROLES           AGE   VERSION
 server01   Ready    control-plane   99s   v1.33.5
 ```
 
+Get url to join worker node or data plane
+```
+$sudo kubeadm token create --print-join-command
+```
+
+
 ## 5. Install the Network Plugin (CNI)
 * To enable communication between nodes, install a [network plugin](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)
 * https://github.com/flannel-io/flannel
