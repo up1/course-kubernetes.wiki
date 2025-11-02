@@ -129,6 +129,7 @@ $sudo kubeadm join <haproxy_ip>:6443 --token <your_token> \
 
 ## 5. Install the Network Plugin (CNI)
 * To enable communication between nodes, install a [network plugin](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)
+* https://github.com/flannel-io/flannel
 
 
 Got error !!
