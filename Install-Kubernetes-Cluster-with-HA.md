@@ -96,6 +96,7 @@ $telnet lb-ip 6443
 ```
 
 ## 4. Initialize the First Control Plane Node
+* [Create cluster with kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/)
 
 Initial cluster
 ```
