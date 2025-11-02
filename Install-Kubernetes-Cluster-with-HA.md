@@ -110,6 +110,7 @@ $vi /etc/containerd/config.toml
 and restart containerd
 
 ```
+$sudo systemctl restart containerd
 $sudo systemctl status containerd
 ```
 
