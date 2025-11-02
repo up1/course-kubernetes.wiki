@@ -168,6 +168,13 @@ $kubectl apply -f https://github.com/flannel-io/flannel/releases/latest/download
 $kubectl get pods -n kube-flannel -o wide
 ```
 
+## 6. Try to deploy ...
+```
+$kubectl apply -f https://k8s.io/examples/pods/simple-pod.yaml
+
+$kubectl get pod
+```
+
 ## Delete cluster
 * https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-reset/
 ```
