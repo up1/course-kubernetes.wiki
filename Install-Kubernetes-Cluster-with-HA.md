@@ -134,8 +134,10 @@ $kubectl get node
 NAME       STATUS   ROLES           AGE   VERSION
 server01   Ready    control-plane   99s   v1.33.5
 
+$kubectl get pods -n kube-system -o wide
 $journalctl -xeu kubelet
 $sudo systemctl status kubelet
+
 ```
 
 Get url to join worker node or data plane
