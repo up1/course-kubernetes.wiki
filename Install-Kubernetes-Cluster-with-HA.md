@@ -32,6 +32,30 @@ $kubelet --version
 $kubectl version --client
 ```
 
+### Load Containerd modules (all nodes)
+```
+$sudo modprobe overlay
+$sudo modprobe br_netfilter
+
+$sudo tee /etc/modules-load.d/k8s.conf <<EOF
+overlay
+br_netfilter
+EOF
+```
+
+### Configure Kubernetes IPv4 networking 
+```
+$sudo vi /etc/sysctl.d/k8s.conf
+
+net.bridge.bridge-nf-call-iptables  = 1
+net.bridge.bridge-nf-call-ip6tables = 1
+net.ipv4.ip_forward   = 1
+```
+Apply
+```
+$sudo sysctl --system
+```
+
 ## 2. Install Docker Engine on Ubuntu for All nodes
 ```
 $for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
@@ -195,5 +219,8 @@ Error :: Warning  DNSConfigForming  9m34s (x19 over 10m)   kubelet  Nameserver l
 ```
 $vi /run/systemd/resolve/resolv.conf
 ```
+
+## Reference websites
+* https://www.cherryservers.com/blog/install-kubernetes-ubuntu
 
 
