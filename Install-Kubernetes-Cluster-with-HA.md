@@ -137,6 +137,11 @@ server01   Ready    control-plane   99s   v1.33.5
 $kubectl get pods -n kube-system -o wide
 $journalctl -xeu kubelet
 $sudo systemctl status kubelet
+```
+
+Got error !!
+```
+Container runtime network not ready" networkReady="NetworkReady=false reason:NetworkPluginNotReady message:Network plugin returns error: cni plugin not initialized"
 
 ```
 
