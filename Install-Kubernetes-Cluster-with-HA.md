@@ -182,4 +182,9 @@ $sudo systemctl restart kubelet
 # Try to create !!
 ```
 
+Error :: Warning  DNSConfigForming  9m34s (x19 over 10m)   kubelet  Nameserver limits were exceeded, some nameservers have been omitted, the applied nameserver line is: 67.207.67.3 67.207.67.2 67.207.67.3
+```
+$vi /run/systemd/resolve/resolv.conf
+```
+
 
