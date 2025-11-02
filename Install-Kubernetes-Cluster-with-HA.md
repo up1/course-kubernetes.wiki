@@ -143,4 +143,19 @@ $kubectl apply -f https://github.com/flannel-io/flannel/releases/latest/download
 $kubectl get pods -n kube-flannel -o wide
 ```
 
+## Delete cluster
+* https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-reset/
+```
+$kubectl config get-contexts
+
+$kubectl config delete-cluster kubernetes
+
+$sudo rm -rf /var/lib/etcd
+$sudo systemctl stop kubelet
+$sudo kubeadm reset
+$sudo systemctl restart kubelet
+
+# Try to create !!
+```
+
 
