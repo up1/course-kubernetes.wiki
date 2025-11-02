@@ -153,6 +153,7 @@ $sudo kubeadm token create --print-join-command
 
 ## 5. Install the Network Plugin (CNI)
 * To enable communication between nodes, install a [network plugin](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/)
+* https://kubernetes.io/docs/concepts/cluster-administration/addons/
 * https://github.com/flannel-io/flannel
 
 
